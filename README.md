@@ -175,15 +175,15 @@ _No CurseForge data available right now / Aucune donnée CurseForge pour le mome
 <div align="center">
 
 <!-- QUOTE_START -->
-> *"And the player was a new story, never told before, written in letters of DNA."*
-> **Julian Gough**, Minecraft End Poem
+> *"Mine your own business."*
+> **Minecraft community**, community pun
 
-> *"Et le joueur était une nouvelle histoire, jamais racontée, écrite en lettres d'ADN."*
-> **Julian Gough**, Poème de fin de Minecraft
+> *"Occupe-toi de tes propres affaires de minage."*
+> **Minecraft community**, jeu de mots de la communauté
 <!-- QUOTE_END -->
 
 <!-- UPDATED_START -->
-<sub>Last updated / Dernière mise à jour : 2026-12-19 12:17 UTC</sub>
+<sub>Last updated / Dernière mise à jour : 2026-12-19 17:12 UTC</sub>
 <!-- UPDATED_END -->
 
 </div>
