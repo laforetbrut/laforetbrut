@@ -175,15 +175,15 @@ _No CurseForge data available right now / Aucune donnée CurseForge pour le mome
 <div align="center">
 
 <!-- QUOTE_START -->
-> *"Mine your own business."*
-> **Minecraft community**, community pun
+> *"The world is only as limited as your imagination."*
+> **Mojang**, Minecraft tagline
 
-> *"Occupe-toi de tes propres affaires de minage."*
-> **Minecraft community**, jeu de mots de la communauté
+> *"Le monde n'est limité que par ton imagination."*
+> **Mojang**, slogan Minecraft
 <!-- QUOTE_END -->
 
 <!-- UPDATED_START -->
-<sub>Last updated / Dernière mise à jour : 2026-12-19 17:12 UTC</sub>
+<sub>Last updated / Dernière mise à jour : 2026-12-19 21:24 UTC</sub>
 <!-- UPDATED_END -->
 
 </div>
