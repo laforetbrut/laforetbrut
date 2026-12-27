@@ -181,15 +181,15 @@ Je bricole du Minecraft moddé, j'écris des ressources FiveM open source, et je
 <div align="center">
 
 <!-- QUOTE_START -->
-> *"The world is not the only one. There are many worlds, and many players."*
-> **Julian Gough**, Minecraft End Poem
+> *"Don't take life too seriously. Even if you do, you won't make it out alive."*
+> **Markus "Notch" Persson**, creator of Minecraft
 
-> *"Le monde n'est pas le seul. Il y a beaucoup de mondes, et beaucoup de joueurs."*
-> **Julian Gough**, Poème de fin de Minecraft
+> *"Ne prends pas la vie trop au sérieux. Même si tu le fais, tu n'en sortiras pas vivant."*
+> **Markus "Notch" Persson**, créateur de Minecraft
 <!-- QUOTE_END -->
 
 <!-- UPDATED_START -->
-<sub>Last updated / Dernière mise à jour : 2026-12-27 13:23 UTC</sub>
+<sub>Last updated / Dernière mise à jour : 2026-12-27 22:19 UTC</sub>
 <!-- UPDATED_END -->
 
 </div>
